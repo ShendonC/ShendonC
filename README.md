@@ -26,7 +26,7 @@ A modular **12-product software ecosystem** designed on a shared **90/10 Obsidia
 
 | Pillar | Modules | Architecture &amp; Scope |
 |---|---|---|
-| **01 · Orchestrate &amp; Unify** | **`Rn`** Runa Suite · **`Op`** Runa Ops · **`Cf`** Runa CFO · **`Cr`** Runa Career · **`Pl`** Runa Plugins | Central hub &amp; runtime backbone (`runa-core`), autonomous DAG orchestration, local-first financial ledger, ATS career targeting, and sandboxed extension SDK. |
+| **01 · Orchestrate &amp; Unify** | **`Rn`** Runa Suite · **`Op`** Runa Ops · **`Cf`** Runa CFO · **`Cr`** Runa Career · **`Pl`** Runa Plugins | Central hub &amp; runtime backbone, autonomous DAG orchestration, local-first financial ledger, ATS career targeting, and sandboxed extension SDK. |
 | **02 · Stream &amp; Connect** | **`Rc`** RunaCast | Zero-latency P2P WebRTC `1440p60` screen sharing &amp; watch parties with WASAPI/PipeWire anti-eco audio isolation, `21:9` cinema framing, and OLED-safe UI. |
 | **03 · Assist &amp; Control** | **`Jv`** Runa Jarvis · **`Hm`** Runa Home · **`Ml`** MochiLoft · **`Ic`** Interview Copilot | Local-first ambient voice/desktop companion, spatial WRGB/CCT room automation, federated 3D multi-agent workspace, and live low-latency native audio copilot. |
 | **04 · Create &amp; Broadcast** | **`Pd`** Produtora Runa · **`Sm`** Runa Social Media | B2B broadcast post-production, 60fps programmatic motion graphics, VSL pipelines, and multi-channel content factory under fail-closed QA (`BT.709` / `-14.0 LUFS`). |
@@ -35,13 +35,8 @@ A modular **12-product software ecosystem** designed on a shared **90/10 Obsidia
 
 ### Open-Source Rust &amp; Windows Systems Suite
 
-<p align="center">
-  <img src="assets/rust_suite_showcase.png" alt="Open-Source Rust and Windows Systems Suite — runa-core, runa-panel, runa-rgb, runa-toys, anker-c200-focus-lock, windhawk-mods" width="100%">
-</p>
-
 | Repository | Stack &amp; Footprint | What It Replaces &amp; Ships |
 |---|---|---|
-| **[runa-core](https://github.com/ShendonC/runa-core)** | Rust · `4.42 MB` combined | Modular ecosystem engine: typed IPC, `AES-256-GCM` Vault, capability Policy Guard, Progressive MCP Gateway, and headless Task Supervisor. |
 | **[runa-panel](https://github.com/ShendonC/runa-panel)** | Rust / WinUSB · `1.84 MB` | Native driver, hardware-decoded 30fps HUD renderer (`tiny-skia`), live CPU/GPU telemetry, and zero-WebView Scene Studio for TURZX 8.8&quot; (`1920×480`) IPS displays. |
 | **[runa-rgb](https://github.com/ShendonC/runa-rgb)** | Rust / DX12 · `3.7 MB` RAM | VRR-safe `egui`/`wgpu` 2D spatial RGB controller (`254+` LEDs across HID/SMBus/wRGB), `0 MB` idle GPU VRAM daemon, and dynamic 5-tier wireless mouse battery tray icon. |
 | **[runa-toys](https://github.com/ShendonC/runa-toys)** | Rust / WinRT · `0.69 MB` idle | Zero-Electron Windows 11 utility suite: AlwaysOnTop, zoomed ColorPicker with WCAG contrast, WinRT OCR, Quick Peek (images/code/PDF), and anti-aliased Snip + Quick Markup. |
